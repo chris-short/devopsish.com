@@ -8,6 +8,10 @@ title: "DevOps'ish 339: Stolen HashiCorp keys, an immortal Sigstore cert, OpenSS
 
 {{< subscribe >}}
 
+[**Runners, cache, and Docker builders in one place**](https://www.warpbuild.com/start?utm_source=devopsish&utm_medium=newsletter&utm_campaign=h2-2026&utm_content=devopsish-2026-12-13) (SPONSOR)
+
+WarpBuild gives you Linux x64, Linux ARM64, macOS, and Windows runners, a fast cache, and remote Docker builders. Pricing is usage based, with no base fee, platform fee, or seat fee. US and EU regions, SSO, and SOC 2 Type 2 are ready when you need them. Try it with $50 in free credits using code START50.
+
 [**Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers**](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/) (4 minute read)
 
 Quota is a budget, not a node. Before this, Kueue could admit a job with quota for 16 GPUs into a cluster that had zero GPU nodes, and the pods would sit Pending while holding quota everybody else in the queue wanted. Cluster Autoscaler users had ProvisioningRequest for this. Karpenter users had nothing. Kueue v0.21 adds an alpha CapacityBuffer admission check: Kueue asks Karpenter for room, waits until Karpenter says it has it, and only then admits the workload. Set a timeout and Kueue hands the quota back and requeues if the nodes never show. You need Kueue v0.21 and Karpenter v1.14 with feature gates on both sides, and Jigisha Patil is honest about the rough edges, like Karpenter reporting room while new nodes are still booting.
